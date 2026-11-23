@@ -38060,5 +38060,37 @@
       "Rating": "4"
     },
     "spotify_url": "https://open.spotify.com/album/1Okk0lo0aBdchXZmjDHjkS"
+  },
+  {
+    "id": 36497752,
+    "title": "Cerulean",
+    "artists": [
+      "Danny L Harle"
+    ],
+    "year": 2026,
+    "labels": [
+      "XL Recordings"
+    ],
+    "formats": [
+      "Vinyl"
+    ],
+    "genres": [
+      "Electronic",
+      "Pop"
+    ],
+    "styles": [
+      "Dance-pop",
+      "Euro Trance",
+      "Synthwave"
+    ],
+    "cover_image": "https://i.discogs.com/HrCEqbVLJilT_0ydTqRYxXkIRpemGHPYYWaC_zMQ1CY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDk3/NzUyLTE3NzEyODUw/ODEtNjQxMy5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/USUGdNuDv7OE0gPtF9LSVcojPulGiBPMeAIXU_TQEyM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDk3/NzUyLTE3NzEyODUw/ODEtNjQxMy5qcGVn.jpeg",
+    "custom_fields": {
+      "Feeling": "Dreamy",
+      "MyGeneres": "Electronic",
+      "Instruments": "Electronics",
+      "Rating": "4"
+    },
+    "spotify_url": "https://open.spotify.com/album/1YbqV9ng7vfzgGbhjR2FfQ"
   }
 ]
